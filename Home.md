@@ -1,1 +1,1 @@
-Welcome to the ASL1718Games wiki!
+Informazioni varie sul progetto
